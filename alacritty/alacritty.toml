@@ -1,0 +1,7 @@
+[window]
+padding.x = 5
+padding.y = 5
+
+[font]
+normal.family = "Iosevka Nerd Font Mono"
+size = 12
