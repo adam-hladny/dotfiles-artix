@@ -182,6 +182,7 @@ bar {
 
 #additional binds:
 bindsym $mod+Shift+w exec ~/.dotfiles/scripts/bg-change.sh
+bindsym Print exec maim ~/Pictures/Screenshots/$(date +%Y-%m-%d-%H%M%S_screenshot).png
 
 #auto start apps:
 exec --no-startup-id picom
