@@ -181,10 +181,10 @@ bar {
 }
 
 #window border customization
-for_window [class=.*] border pixel 1
+default_border pixel 1
 client.unfocused	#080808 #080808 #080808 #080808 #080808
 client.focused_inactive #080808 #080808 #080808 #080808 #080808
-client.focused		#323437 #323437 #323437 #323437 #323437
+client.focused		#323437 #323437 #323437 #949494 #323437
 gaps inner 4
 
 #additional binds:
