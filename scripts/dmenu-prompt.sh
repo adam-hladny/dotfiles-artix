@@ -1,0 +1,3 @@
+#!/bin/sh
+
+[ $(echo -e "no\nyes" | dmenu -i -p "$1") == "yes" ] && $2
