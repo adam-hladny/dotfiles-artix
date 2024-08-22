@@ -186,6 +186,7 @@ smart_gaps on
 #additional binds:
 bindsym $mod+Shift+w exec ~/.dotfiles/scripts/bg-change.sh
 bindsym Print exec maim ~/Pictures/Screenshots/$(date +%Y-%m-%d-%H%M%S_screenshot).png
+bindsym $mod+t floating disable
 
 #auto start apps:
 exec --no-startup-id xrandr --output DisplayPort-2 --mode 1920x1080 --rate 144
@@ -193,5 +194,3 @@ exec --no-startup-id ~/.dotfiles/scripts/bar.sh | lemonbar -g x24 -B '#222222' -
 exec --no-startup-id picom
 exec_always ~/.dotfiles/scripts/bg-change.sh
 exec --no-startup-id openrgb --startminimized
-
-
