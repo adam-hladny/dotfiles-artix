@@ -1,31 +1,33 @@
-[window]
-padding.x = 5
-padding.y = 5
+[window.padding]
+x = 5
+y = 5
 
 [font]
-normal.family = "Iosevka Nerd Font Mono"
 size = 12
 
+[font.normal]
+family = "Iosevka Nerd Font Mono"
+
 [colors.primary]
-foreground = "#BDBDBD"
-background = "#080808"
+foreground = "#D9E6F2"
+background = "#09111A"
 
 [colors.normal]
-black   = "#323437"
-red     = "#FF5454"
-green   = "#8CC85F"
-yellow  = "#E3C78A"
-blue    = "#80A0FF"
-magenta = "#CF87E8"
-cyan    = "#79DAC8"
-white   = "#C6C6C6"
+black = "#000000"
+red = "#AC6D74"
+green = "#74AC6D"
+yellow = "#ACA46D"
+blue = "#6D74AC"
+magenta = "#A46DAC"
+cyan = "#6DACA4"
+white = "#E6E6E6"
 
 [colors.bright]
-black   = "#949494"
-red     = "#FF5189"
-green   = "#36C692"
-yellow  = "#C2C292"
-blue    = "#74B2FF"
-magenta = "#AE81FF"
-cyan    = "#85DC85"
-white   = "#E4E4E4"
+black = "#262626"
+red = "#D6B8BC"
+green = "#BCD6B8"
+yellow = "#D6D3B8"
+blue = "#B8BCD6"
+magenta = "#D3B8D6"
+cyan = "#B8D6D3"
+white = "#FFFFFF"
