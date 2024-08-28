@@ -189,7 +189,8 @@ bindsym Print exec maim ~/Pictures/Screenshots/$(date +%Y-%m-%d-%H%M%S_screensho
 bindsym $mod+t floating disable
 
 #auto start apps:
-exec --no-startup-id jackd -d alsa -r 192000 -p 128 -n 2 -d hw:U192k
+exec --no-startup-id jackd -d alsa -r 48000 -p 512 -n 3 -d hw:U192k
+exec --no-startup-id pactl load-module module-jack-sink channels=2; pactl load-module module-jack-source channels=2; pacmd set-default-sink jack_out
 exec --no-startup-id xrandr --output DisplayPort-2 --mode 1920x1080 --rate 144
 exec --no-startup-id ~/.dotfiles/scripts/bar.sh | lemonbar -g x24 -B '#222222' -F '#ffffff'
 exec --no-startup-id picom
