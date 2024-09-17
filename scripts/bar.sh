@@ -9,9 +9,11 @@ IFS=' ' read -r -a cpu_r1 <<< $(read_cpu)
 while true; do
 	#simple stuff
 	app=$(i3-msg -t get_tree | jq -r ".. | select(.focused? == true) | .name")
-	mem=$(free | awk '/^Mem/ {printf "%.2f", $3/$2 * 100.0}')
-	date=$(date "+%d-%b-%Y")
+#disabled:	mem=$(free | awk '/^Mem/ {printf "%.2f", $3/$2 * 100.0}')
+	mem_g=$(free | awk '/^Mem/ {printf "%.1f/%.1fG", $3 / 1024 / 1024, $2 / 1024 / 1024}')
+	date=$(date "+%d-%b")
 	time=$(date "+%H:%M")
+	cpu_t=$(awk -v temp=$(cat /sys/class/thermal/thermal_zone0/temp) 'BEGIN {printf "%.1f", temp / 1000}')
 
 	#workspaces
 	workspaces=$(i3-msg -t get_workspaces | jq -r '.[] | "\(.name) \(.focused)"')
@@ -36,8 +38,8 @@ while true; do
 	cpu_r1="$cpu_r2"
 
 	#gpu usage
-	gpu=""
-	echo "%{l}  $wss%{c}$app%{r}mem:$mem%% cpu:$cpu%% gpu:$gpu%% | $date | $time  "
+#disabled:	gpu=""
+	echo "%{l}  $wss%{c}$app%{r}mem: $mem_g | cpu: $cpu%% ${cpu_t}c | $date $time  "
 
 	sleep 0.2
 done

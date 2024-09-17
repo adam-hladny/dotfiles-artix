@@ -4,3 +4,6 @@
 export PS1='[\[\e[94m\]\u\[\e[0m\]@\[\e[94m\]\h\[\e[0m\] \[\e[96m\]\W\[\e[0m\]]\[\e[97m\]\$\[\e[0m\]'
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
+
+export EDITOR=vim
+export VISUAL="$EDITOR"
