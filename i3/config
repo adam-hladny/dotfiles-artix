@@ -146,7 +146,7 @@ bindsym $mod+Shift+e exec ~/.dotfiles/scripts/dmenu-prompt.sh "exit i3?" "i3-msg
 mode "resize" {
         # These bindings trigger as soon as you enter the resize mode
 
-        # Pressing left will shrink the window’s width.
+        # Pressing left will shrink the window�s width.
         # Pressing right will grow the window’s width.
         # Pressing up will shrink the window’s height.
         # Pressing down will grow the window’s height.
@@ -186,7 +186,8 @@ smart_gaps on
 #additional binds:
 bindsym $mod+Shift+w exec ~/.dotfiles/scripts/bg-change.sh
 bindsym $mod+Shift+s exec maim -s /dev/stdout | xclip -selection clipboard -t image/png
-bindsym $mod+t floating disable
+#bindsym $mod+Control+s exec ~/.dotfiles/scripts/dmenu-prompt.sh "" "i3-msg exit"
+bindsym $mod+t floating toggle
 
 #auto start apps:
 exec --no-startup-id jackd -d alsa -r 48000 -p 512 -n 3 -d hw:U192k
