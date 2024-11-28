@@ -1,10 +1,13 @@
 " vim-plug
 call plug#begin('~/.dotfiles/vim/plugged')
-
+Plug 'nanotech/jellybeans.vim'
+Plug 'tomasiser/vim-code-dark'
 call plug#end()
 
 " visual
-colorscheme sorbet
+set t_Co=256
+set t_ut=
+colorscheme jellybeans
 set relativenumber
 set laststatus=2 cursorline
 set hlsearch incsearch showmatch
