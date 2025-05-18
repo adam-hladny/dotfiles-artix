@@ -172,6 +172,7 @@ smart_gaps on
 bindsym $mod+Shift+w exec ~/.dotfiles/scripts/bg-change.sh
 bindsym $mod+Shift+s exec maim -s /dev/stdout | xclip -selection clipboard -t image/png
 bindsym $mod+t floating toggle
+exec --no-startup-id setxkbmap -layout us,sk -variant ,qwerty -option 'grp:win_space_toggle'
 
 #auto start services:
 ##should switch to openrc services!

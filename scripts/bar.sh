@@ -39,7 +39,11 @@ while true; do
 
 	#gpu usage
 #disabled:	gpu=""
-	echo "%{l}  $wss%{c}$app%{r}mem: $mem_g | cpu: $cpu%% ${cpu_t}c | $date $time  "
 
-	sleep 0.2
+	#kb layout
+	kb=$(xkb-switch | cut -d'(' -f1)
+
+	echo "%{l}  $wss%{c}$app%{r}mem: $mem_g | cpu: $cpu%% ${cpu_t}c | $kb | $date $time  "
+
+	sleep .5
 done
