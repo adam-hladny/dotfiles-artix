@@ -174,12 +174,12 @@ bindsym $mod+Shift+s exec maim -s /dev/stdout | xclip -selection clipboard -t im
 bindsym $mod+t floating toggle
 exec --no-startup-id setxkbmap -layout us,sk -variant ,qwerty -option 'grp:win_space_toggle'
 
-#auto start services:
-##should switch to openrc services!
-
 #audio
 exec --no-startup-id jackd -d alsa -r 48000 -p 512 -n 3 -d hw:U192k
-#visual
+exec --no-startup-id ~/.dotfiles/scripts/jackd-init.sh
+
+
+#visual services (should use openrc?)
 exec --no-startup-id xrandr --output DisplayPort-2 --mode 1920x1080 --rate 144
 exec --no-startup-id ~/.dotfiles/scripts/bar.sh | lemonbar -g x24 -B '#222222' -F '#ffffff'
 exec --no-startup-id picom
