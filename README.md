@@ -1,6 +1,6 @@
-# dotfiles
+# dotfiles-artix
 
-Artix Linux dotfiles
+dotfiles of main pc @artix
 
 - i3wm
 - alacritty
